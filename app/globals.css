@@ -1,0 +1,20 @@
+/* Tailwind CSS Directives - MUST BE FIRST */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Color Variables */
+:root {
+  /* Generate color palette based on #10B981 */
+  --color-primary: #10B981;
+  --color-primary-dark: #0f9a6e; /* darker shade */
+  --color-primary-light: #2ed69f; /* lighter shade */
+  --color-secondary: #f97316; /* complementary color */
+  --color-accent: #3b82f6; /* accent color */
+  --color-background: #ffffff;
+  --color-text: #1f2937;
+  --color-success: #34d399;
+  --color-warning: #facc15;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+}
